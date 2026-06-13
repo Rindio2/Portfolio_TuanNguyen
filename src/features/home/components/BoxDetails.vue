@@ -104,7 +104,7 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
       <div class="box-details-content">
         <div class="box-details-title">
           <AppearingText
-            text="David"
+            text="Tuan Nguyen"
             :steps="1"
             :duration="0.35"
             @timeline:created="(tl: gsap.core.Timeline) => handleTimelineCreated(tl, 0)"
@@ -139,13 +139,13 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
     position: absolute;
     padding-bottom: 3px;
     padding-right: var(--line-length);
-    width: 240px;
+    width: 320px;
     max-width: calc(var(--svw) * 30);
     transform: translate(-100%, -50%);
   }
 
   @include mixins.landscape-large {
-    width: 240px;
+    width: 320px;
   }
 
   &::after,
@@ -206,8 +206,7 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
     align-items: center;
     gap: var(--space-xs);
     flex-direction: row;
-    white-space: nowrap;
-    height: var(--icon-size-sm);
+    min-height: var(--icon-size-sm);
   }
 
   &-icon {
@@ -240,6 +239,8 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
 
     &-copy {
       flex: 0.5;
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
   }
 }

@@ -99,7 +99,7 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
     <div ref="wrapperRef" class="box-description">
       <div class="box-description-content">
         <div class="box-description-details">
-          <p class="box-description-details-name">David</p>
+          <p class="box-description-details-name">Tuan Nguyen</p>
           <div class="box-description-details-location">
             <PinIcon class="box-description-details-location-icon" />
             <p class="box-description-details-location-copy">{{ t("germany") }}</p>
@@ -160,6 +160,7 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: var(--space-sm);
 
     @include mixins.landscape {
       display: none;
@@ -168,12 +169,14 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
     &-name {
       font-size: var(--font-size-title-xs);
       font-weight: 700;
+      flex-shrink: 0;
     }
 
     &-location {
       display: flex;
       align-items: center;
       gap: var(--space-xs);
+      min-width: 0;
 
       &-icon {
         width: var(--icon-size-xs);
@@ -183,6 +186,8 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
 
       &-copy {
         font-size: var(--font-size-md);
+        overflow-wrap: anywhere;
+        text-align: right;
       }
     }
   }

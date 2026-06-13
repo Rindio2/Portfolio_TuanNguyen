@@ -34,9 +34,9 @@ const toggleSounds = () => {
 <style scoped lang="scss">
 .music-toggle {
   &-dark {
-    background-color: var(--color-dark-blue-500);
-    color: var(--color-white-400);
-    --icon-color: var(--color-white-400);
+    background-color: var(--color-white-400);
+    color: var(--color-orange-400);
+    --icon-color: var(--color-orange-400);
   }
 }
 </style>

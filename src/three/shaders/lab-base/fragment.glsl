@@ -4,8 +4,8 @@ varying vec3 vPosition;
 uniform sampler2D uDiffuseMap;
 uniform float uProgress;
 
-#define COLOR_TOP vec3(0.,0.38,0.69)
-#define COLOR_CYAN vec3(0.27, 1.0, 1.0)
+#define COLOR_TOP vec3(1.0, 0.62, 0.22)
+#define COLOR_ORANGE vec3(0.78, 0.32, 0.0)
 
 #define SHADOW_START -0.4
 #define SHADOW_END 0.
@@ -39,8 +39,8 @@ void main() {
 
     float shadow = smoothstep(SHADOW_END, SHADOW_START, vPosition.y);
 
-    // Mix base color with cyan color based on ring mask
-    vec3 color = mix(diffuse.rgb, COLOR_CYAN, ring * (0.1 + 0.9 * uProgress));
+    // Mix base color with orange color based on ring mask
+    vec3 color = mix(diffuse.rgb, COLOR_ORANGE, ring * (0.1 + 0.9 * uProgress));
     color = mix(color, SHADOW_COLOR, shadow * SHADOW_OPACITY);
 
     gl_FragColor = vec4(color, 1.0);

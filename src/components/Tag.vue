@@ -28,22 +28,55 @@ const classes = computed(() => ["tag", `tag-variant-${props.variant}`]);
 
   &-variant {
     &-three {
-      background-color: #ed9c55;
-      color: #492708;
+      background-color: #ffb35c;
+      color: #3b220b;
     }
 
     &-react {
-      background-color: #61dafb;
-      color: #0f2e36;
+      background-color: #fff0dc;
+      color: #2f2418;
+      border-color: #ffb35c;
+    }
+
+    &-typescript {
+      background-color: #ff8400;
+      color: white;
+    }
+
+    &-tailwind {
+      background-color: #fff0dc;
+      color: #2f2418;
+      border-color: #ffb35c;
+    }
+
+    &-bootstrap {
+      background-color: #e66f00;
+      color: white;
+    }
+
+    &-express {
+      background-color: #2f2418;
+      color: white;
+    }
+
+    &-mysql {
+      background-color: #ffb35c;
+      color: #3b220b;
+    }
+
+    &-jwt {
+      background-color: #fff0dc;
+      color: #2f2418;
+      border-color: #ff8400;
     }
 
     &-websockets {
-      background-color: #2674a4;
+      background-color: #e66f00;
       color: white;
     }
 
     &-redis {
-      background-color: #ce4036;
+      background-color: #bf4f00;
       color: white;
     }
 
@@ -58,37 +91,38 @@ const classes = computed(() => ["tag", `tag-variant-${props.variant}`]);
     }
 
     &-javascript {
-      background-color: #ffdf4f;
-      color: #362d03;
+      background-color: #ffb35c;
+      color: #3b220b;
     }
 
     &-node {
-      background-color: #237d23;
+      background-color: #2f2418;
       color: white;
     }
 
     &-next {
       background-color: white;
-      color: black;
+      color: #2f2418;
+      border-color: #ff8400;
     }
 
     &-kubernetes {
-      background-color: #326ce5;
+      background-color: #e66f00;
       color: white;
     }
 
     &-postgresql {
-      background-color: #2f6c92;
-      color: white;
+      background-color: #ffb35c;
+      color: #3b220b;
     }
 
     &-ogl {
-      background-color: #0e5495;
+      background-color: #bf4f00;
       color: white;
     }
 
     &-glsl {
-      background-color: #95630e;
+      background-color: #2f2418;
       color: white;
     }
   }

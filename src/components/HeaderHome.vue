@@ -132,8 +132,9 @@ onMounted(() => {
       background-color 0.1s ease-in-out;
 
     &-dark {
-      background-color: var(--color-dark-blue-500);
-      color: var(--color-white-400);
+      background-color: var(--color-white-400);
+      color: var(--color-text-400);
+      box-shadow: 0 8px 24px rgba(255, 132, 0, 0.16);
     }
   }
 
@@ -153,7 +154,7 @@ onMounted(() => {
     opacity: 0;
 
     &-dark {
-      background-color: var(--color-cyan-500);
+      background-color: var(--color-orange-400);
     }
 
     &-active {

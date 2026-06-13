@@ -183,8 +183,8 @@ const getInTouchClassNames = computed(() => {
   }
 
   &-dark {
-    color: var(--color-white-400);
-    --icon-color: var(--color-white-400);
+    color: var(--color-text-400);
+    --icon-color: var(--color-orange-400);
   }
 
   &-get-in-touch {

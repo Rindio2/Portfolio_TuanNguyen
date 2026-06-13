@@ -2,6 +2,12 @@ export type TagVariant =
   | "three"
   | "websockets"
   | "react"
+  | "typescript"
+  | "tailwind"
+  | "bootstrap"
+  | "express"
+  | "mysql"
+  | "jwt"
   | "redis"
   | "gray"
   | "html"
@@ -18,6 +24,12 @@ export const tagLabels = {
   three: "Three.js",
   websockets: "WebSockets",
   react: "React",
+  typescript: "TypeScript",
+  tailwind: "TailwindCSS",
+  bootstrap: "Bootstrap",
+  express: "Express",
+  mysql: "MySQL2",
+  jwt: "JWT",
   redis: "Redis",
   gray: "Gray",
   html: "HTML",

@@ -48,7 +48,7 @@ const props = defineProps<{
 
   &-dark {
     &::after {
-      background-color: var(--color-dark-blue-600);
+      background-color: var(--color-orange-400);
     }
   }
 

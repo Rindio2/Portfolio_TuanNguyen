@@ -107,19 +107,25 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
 };
 
 const SERVICES_EN = [
-  { name: "Three.js & WebGL" },
-  { name: "Node.js & WebSockets" },
-  { name: "React & Vue" },
-  { name: "Kubernetes & Redis" },
-  { name: "Real-time Multiplayer" },
+  { name: "HTML, CSS, JavaScript, TypeScript" },
+  { name: "ReactJS, Next.js, Vite" },
+  { name: "Tailwind CSS, Bootstrap, Figma" },
+  { name: "Node.js, Express.js, NestJS, RESTful API" },
+  { name: "MongoDB, Mongoose, PostgreSQL, MySQL" },
+  { name: "JWT Auth, Google OAuth, SMTP Email" },
+  { name: "CRUD, MVC, Git, GitHub" },
+  { name: "Nginx, PM2, Linux VPS, SSL/HTTPS" },
 ] as const satisfies { name: string }[];
 
 const SERVICES_DE = [
-  { name: "Three.js & WebGL" },
-  { name: "Node.js & WebSockets" },
-  { name: "React & Vue" },
-  { name: "Kubernetes & Redis" },
-  { name: "Echtzeit-Mehrspieler" },
+  { name: "HTML, CSS, JavaScript, TypeScript" },
+  { name: "ReactJS, Next.js, Vite" },
+  { name: "Tailwind CSS, Bootstrap, Figma" },
+  { name: "Node.js, Express.js, NestJS, RESTful API" },
+  { name: "MongoDB, Mongoose, PostgreSQL, MySQL" },
+  { name: "JWT Auth, Google OAuth, SMTP Email" },
+  { name: "CRUD, MVC, Git, GitHub" },
+  { name: "Nginx, PM2, Linux VPS, SSL/HTTPS" },
 ] as const satisfies { name: string }[];
 
 const services = computed(() => {
