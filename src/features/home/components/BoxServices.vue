@@ -107,25 +107,27 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
 };
 
 const SERVICES_EN = [
-  { name: "HTML, CSS, JavaScript, TypeScript" },
-  { name: "ReactJS, Next.js, Vite" },
-  { name: "Tailwind CSS, Bootstrap, Figma" },
+  { name: "TypeScript, JavaScript, Dart, Python, SQL" },
+  { name: "HTML5, CSS3, SCSS, Tailwind CSS, Bootstrap" },
+  { name: "ReactJS, Next.js, Vue.js, Vite, Three.js" },
+  { name: "Flutter (iOS, Android, Web), Shopify" },
   { name: "Node.js, Express.js, NestJS, RESTful API" },
-  { name: "MongoDB, Mongoose, PostgreSQL, MySQL" },
-  { name: "JWT Auth, Google OAuth, SMTP Email" },
-  { name: "CRUD, MVC, Git, GitHub" },
-  { name: "Nginx, PM2, Linux VPS, SSL/HTTPS" },
+  { name: "PostgreSQL, MongoDB, MySQL, Redis, Prisma" },
+  { name: "Firebase Auth, JWT, Google OAuth, S3/MinIO" },
+  { name: "Docker, Nginx, PM2, Linux VPS, SSL/HTTPS" },
+  { name: "Git, GitHub, Cloudflare, Vercel, Figma" },
 ] as const satisfies { name: string }[];
 
 const SERVICES_DE = [
-  { name: "HTML, CSS, JavaScript, TypeScript" },
-  { name: "ReactJS, Next.js, Vite" },
-  { name: "Tailwind CSS, Bootstrap, Figma" },
+  { name: "TypeScript, JavaScript, Dart, Python, SQL" },
+  { name: "HTML5, CSS3, SCSS, Tailwind CSS, Bootstrap" },
+  { name: "ReactJS, Next.js, Vue.js, Vite, Three.js" },
+  { name: "Flutter (iOS, Android, Web), Shopify" },
   { name: "Node.js, Express.js, NestJS, RESTful API" },
-  { name: "MongoDB, Mongoose, PostgreSQL, MySQL" },
-  { name: "JWT Auth, Google OAuth, SMTP Email" },
-  { name: "CRUD, MVC, Git, GitHub" },
-  { name: "Nginx, PM2, Linux VPS, SSL/HTTPS" },
+  { name: "PostgreSQL, MongoDB, MySQL, Redis, Prisma" },
+  { name: "Firebase Auth, JWT, Google OAuth, S3/MinIO" },
+  { name: "Docker, Nginx, PM2, Linux VPS, SSL/HTTPS" },
+  { name: "Git, GitHub, Cloudflare, Vercel, Figma" },
 ] as const satisfies { name: string }[];
 
 const services = computed(() => {
@@ -183,7 +185,7 @@ const services = computed(() => {
   }
 
   @include mixins.landscape-large {
-    width: 380px;
+    width: 440px;
     max-width: calc(var(--svw) * 36);
   }
 
