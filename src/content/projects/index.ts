@@ -7,6 +7,7 @@ export const projectIds = [
   "luyen-thi-bedu",
   "rindi-shop",
   "rindi-shop-vn",
+  "nep-nha-homestay",
   "cafe-shopify",
   "fashion-shopify",
   "snacks-shopify",

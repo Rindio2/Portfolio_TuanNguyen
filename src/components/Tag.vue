@@ -140,6 +140,11 @@ const classes = computed(() => ["tag", `tag-variant-${props.variant}`]);
       background-color: #ff8400;
       color: white;
     }
+
+    &-mongodb {
+      background-color: #ffb35c;
+      color: #3b220b;
+    }
   }
 }
 </style>

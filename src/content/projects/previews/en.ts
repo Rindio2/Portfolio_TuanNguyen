@@ -4,6 +4,7 @@ import thumbGingerSpark from "../../../assets/thumbnails/ginger-spark.jpg";
 import thumbLuyenThiBedu from "../../../assets/thumbnails/luyen-thi-bedu.png";
 import thumbRindiShopApp from "../../../assets/thumbnails/rindi-shop-app.jpg";
 import thumbRindiShopVn from "../../../assets/thumbnails/rindi-shop-vn.webp";
+import thumbNepNhaHomestay from "../../../assets/thumbnails/nep-nha-homestay.png";
 import thumbCafeShopify from "../../../assets/thumbnails/cafe-shopify.jpg";
 import thumbFashionShopify from "../../../assets/thumbnails/fashion-shopify.jpg";
 import thumbSnacksShopify from "../../../assets/thumbnails/snacks-shopify.jpg";
@@ -52,6 +53,12 @@ export default [
     thumbnail: thumbRindiShopVn,
     description: "Mô hình & quà tặng chọn lọc | Rindi Shop Official",
     link: "https://rindishop.com.vn/",
+  },
+  {
+    title: "Nếp Nhà Homestay",
+    slug: "nep-nha-homestay",
+    thumbnail: thumbNepNhaHomestay,
+    description: "Website đặt phòng homestay tuyển chọn tại Sa Pa, Đà Lạt & Hội An",
   },
   {
     title: "AURA ROASTERY (Shopify)",

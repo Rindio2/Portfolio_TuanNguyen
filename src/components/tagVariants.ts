@@ -21,7 +21,8 @@ export type TagVariant =
   | "glsl"
   | "flutter"
   | "nestjs"
-  | "shopify";
+  | "shopify"
+  | "mongodb";
 
 export const tagLabels = {
   three: "Three.js",
@@ -47,4 +48,5 @@ export const tagLabels = {
   flutter: "Flutter",
   nestjs: "NestJS",
   shopify: "Shopify",
+  mongodb: "MongoDB",
 } as const satisfies Record<TagVariant, string>;
