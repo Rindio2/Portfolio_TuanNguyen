@@ -1,12 +1,23 @@
+import thumbUnitedKinder from "../../../assets/thumbnails/united-kinder.png";
 import thumbWebIntroProduct from "../../../assets/thumbnails/web-intro-product.jpg";
 import thumbGingerSpark from "../../../assets/thumbnails/ginger-spark.jpg";
 import thumbLuyenThiBedu from "../../../assets/thumbnails/luyen-thi-bedu.png";
 import thumbRindiShopApp from "../../../assets/thumbnails/rindi-shop-app.jpg";
 import thumbRindiShopVn from "../../../assets/thumbnails/rindi-shop-vn.webp";
+import thumbCafeShopify from "../../../assets/thumbnails/cafe-shopify.jpg";
+import thumbFashionShopify from "../../../assets/thumbnails/fashion-shopify.jpg";
+import thumbSnacksShopify from "../../../assets/thumbnails/snacks-shopify.jpg";
 
 import type { ProjectPreview } from "../../types";
 
 export default [
+  {
+    title: "United Kinder",
+    slug: "united-kinder",
+    thumbnail: thumbUnitedKinder,
+    description: "Nền tảng quản lý mầm non & kết nối phụ huynh (App & Staff CMS)",
+    link: "https://app.rinditech.vn/",
+  },
   {
     title: "web-intro-product",
     slug: "web-intro-product",
@@ -41,5 +52,26 @@ export default [
     thumbnail: thumbRindiShopVn,
     description: "Mô hình & quà tặng chọn lọc | Rindi Shop Official",
     link: "https://rindishop.com.vn/",
+  },
+  {
+    title: "AURA ROASTERY (Shopify)",
+    slug: "cafe-shopify",
+    thumbnail: thumbCafeShopify,
+    description: "Quán Cafe & Cà Phê Rang Xay — Shopify Storefront",
+    link: "https://rinditech.vn/demos/cafe-shopify.html",
+  },
+  {
+    title: "VELOURA STUDIO (Shopify)",
+    slug: "fashion-shopify",
+    thumbnail: thumbFashionShopify,
+    description: "Shop Quần Áo Thời Trang — Shopify Storefront",
+    link: "https://rinditech.vn/demos/fashion-shopify.html",
+  },
+  {
+    title: "CRUNCHY HOUSE (Shopify)",
+    slug: "snacks-shopify",
+    thumbnail: thumbSnacksShopify,
+    description: "Cửa Hàng Đồ Ăn Vặt D2C — Shopify Storefront",
+    link: "https://rinditech.vn/demos/snacks-shopify.html",
   },
 ] as const satisfies ProjectPreview[];

@@ -34,22 +34,42 @@ watch(projectId, () => {
     </div>
     <p class="project-hero-description" v-html="content.description"></p>
     <div class="project-hero-buttons">
-      <Link v-if="content.live" :href="content.live" external class="project-hero-button" data-cursor="arrow-external">
-        <Button renderAs="div" variant="accent" class="children-unclickable" data-hoversound="hover">{{
-          t("live-view")
-        }}</Button>
-      </Link>
-      <Link
-        v-if="content.source"
-        :href="content.source"
-        external
-        class="project-hero-button"
-        data-cursor="arrow-external"
-      >
-        <Button renderAs="div" variant="border" class="children-unclickable" data-hoversound="hover">{{
-          t("source-code")
-        }}</Button>
-      </Link>
+      <template v-if="content.links?.length">
+        <Link
+          v-for="(action, index) in content.links"
+          :key="action.url"
+          :href="action.url"
+          external
+          class="project-hero-button"
+          data-cursor="arrow-external"
+        >
+          <Button
+            renderAs="div"
+            :variant="action.variant ?? (index === 0 ? 'accent' : 'border')"
+            class="children-unclickable"
+            data-hoversound="hover"
+            >{{ action.label }}</Button
+          >
+        </Link>
+      </template>
+      <template v-else>
+        <Link v-if="content.live" :href="content.live" external class="project-hero-button" data-cursor="arrow-external">
+          <Button renderAs="div" variant="accent" class="children-unclickable" data-hoversound="hover">{{
+            t("live-view")
+          }}</Button>
+        </Link>
+        <Link
+          v-if="content.source"
+          :href="content.source"
+          external
+          class="project-hero-button"
+          data-cursor="arrow-external"
+        >
+          <Button renderAs="div" variant="border" class="children-unclickable" data-hoversound="hover">{{
+            t("source-code")
+          }}</Button>
+        </Link>
+      </template>
     </div>
   </div>
 </template>
@@ -66,6 +86,7 @@ watch(projectId, () => {
 
   &-button {
     flex: 0.5;
+    white-space: nowrap;
 
     @include mixins.mq("md") {
       width: fit-content;
@@ -76,6 +97,7 @@ watch(projectId, () => {
     grid-row: 3;
     grid-column: 1 / 13;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
     gap: var(--space-sm);

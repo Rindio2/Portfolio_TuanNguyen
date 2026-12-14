@@ -125,6 +125,21 @@ const classes = computed(() => ["tag", `tag-variant-${props.variant}`]);
       background-color: #2f2418;
       color: white;
     }
+
+    &-flutter {
+      background-color: #ff8400;
+      color: white;
+    }
+
+    &-nestjs {
+      background-color: #bf4f00;
+      color: white;
+    }
+
+    &-shopify {
+      background-color: #ff8400;
+      color: white;
+    }
   }
 }
 </style>

@@ -5,6 +5,12 @@ import type { ProjectComponent } from "../features/projects/types";
 
 export type ProjectId = (typeof projectIds)[number];
 
+export interface ProjectActionLink {
+  label: string;
+  url: string;
+  variant?: "accent" | "border";
+}
+
 export interface ProjectContent {
   title: string;
   theme: "light" | "dark";
@@ -13,6 +19,7 @@ export interface ProjectContent {
   videoBorder?: boolean;
   live?: string;
   source?: string;
+  links?: readonly ProjectActionLink[];
   components?: ProjectComponent[];
 }
 
